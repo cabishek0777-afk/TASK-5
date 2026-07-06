@@ -1,0 +1,426 @@
+Frame 1: 66 bytes on wire (528 bits), 66 bytes captured (528 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul  6, 2026 09:22:49.804933000 UTC
+    UTC Arrival Time: Jul  6, 2026 09:22:49.804933000 UTC
+    Epoch Arrival Time: 1783329769.804933000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000000000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 0.000000000 seconds]
+    Frame Number: 1
+    Frame Length: 66 bytes (528 bits)
+    Capture Length: 66 bytes (528 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp]
+Ethernet II, Src: 02:fc:00:00:00:05 (02:fc:00:00:00:05), Dst: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+    Destination: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        Address: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        Address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.0.2.1, Dst: 192.0.2.2
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x8bf2 (35826)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 60
+    Protocol: TCP (6)
+    Header Checksum: 0x2ece [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.0.2.1
+    Destination Address: 192.0.2.2
+Transmission Control Protocol, Src Port: 60404, Dst Port: 2024, Seq: 1, Ack: 1, Len: 0
+    Source Port: 60404
+    Destination Port: 2024
+    [Stream index: 0]
+    [Conversation completeness: Incomplete (0)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .0.. = ACK: Absent
+        .... ..0. = SYN-ACK: Absent
+        .... ...0 = SYN: Absent
+        [Completeness Flags: [ Null ]]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3859495798
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3428212686
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 332
+    [Calculated window size: 332]
+    [Window size scaling factor: -1 (unknown)]
+    Checksum: 0x2179 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3682136458: TSval 3682136458, TSecr 3260284696
+            Timestamp echo reply: 3260284696
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.000000000 seconds]
+        [Time since previous frame in this TCP stream: 0.000000000 seconds]
+
+Frame 2: 175 bytes on wire (1400 bits), 175 bytes captured (1400 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul  6, 2026 09:22:49.804945000 UTC
+    UTC Arrival Time: Jul  6, 2026 09:22:49.804945000 UTC
+    Epoch Arrival Time: 1783329769.804945000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000012000 seconds]
+    [Time delta from previous displayed frame: 0.000012000 seconds]
+    [Time since reference or first frame: 0.000012000 seconds]
+    Frame Number: 2
+    Frame Length: 175 bytes (1400 bits)
+    Capture Length: 175 bytes (1400 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp:data]
+Ethernet II, Src: 02:fc:00:00:00:01 (02:fc:00:00:00:01), Dst: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+    Destination: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        Address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        Address: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.0.2.2, Dst: 192.0.2.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 161
+    Identification: 0x3a2d (14893)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x7c26 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.0.2.2
+    Destination Address: 192.0.2.1
+Transmission Control Protocol, Src Port: 2024, Dst Port: 60404, Seq: 1, Ack: 1, Len: 109
+    Source Port: 2024
+    Destination Port: 60404
+    [Stream index: 0]
+    [Conversation completeness: Incomplete (4)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 0... = Data: Absent
+        .... .1.. = ACK: Present
+        .... ..0. = SYN-ACK: Absent
+        .... ...0 = SYN: Absent
+        [Completeness Flags: ···A··]
+    [TCP Segment Len: 109]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3428212686
+    [Next Sequence Number: 110    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3859495798
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 124
+    [Calculated window size: 124]
+    [Window size scaling factor: -1 (unknown)]
+    Checksum: 0x8497 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3260284737: TSval 3260284737, TSecr 3682136458
+            Timestamp echo reply: 3682136458
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.000012000 seconds]
+        [Time since previous frame in this TCP stream: 0.000012000 seconds]
+    [SEQ/ACK analysis]
+        [Bytes in flight: 109]
+        [Bytes sent since last PSH flag: 109]
+    TCP payload (109 bytes)
+Data (109 bytes)
+
+0000  81 0e 22 45 78 70 65 63 74 53 74 64 45 72 72 22   .."ExpectStdErr"
+0010  82 5b 28 b5 2f fd 00 28 94 02 00 62 85 13 1a 80   .[(./..(...b....
+0020  4b 73 60 28 a2 90 95 b4 b3 35 09 0e 79 45 a5 b5   Ks`(.....5..yE..
+0030  88 8e 36 f6 ac 2a 3b 38 1d c8 de 97 84 95 42 69   ..6..*;8......Bi
+0040  90 8c 4f f2 9a af e0 2a 22 d7 26 f0 4b c7 e1 17   ..O....*".&.K...
+0050  c0 05 c3 41 87 e5 d3 e5 02 46 b2 66 73 f0 e7 54   ...A.....F.fs..T
+0060  9c 24 cb fb b2 66 82 36 1e 0b 55 3c 00            .$...f.6..U<.
+    Data: 810e2245787065637453746445727222825b28b52ffd00289402006285131a804b736028a29095b4b335090e7945a5b5888e36f6ac2a3b381dc8de9784954269908c4ff29aafe02a22d726f04bc7e117c005c34187e5d3e50246b26673f0e7549c24cbfbb26682361e0b553c00
+    [Length: 109]
+
+Frame 3: 66 bytes on wire (528 bits), 66 bytes captured (528 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul  6, 2026 09:22:49.805642000 UTC
+    UTC Arrival Time: Jul  6, 2026 09:22:49.805642000 UTC
+    Epoch Arrival Time: 1783329769.805642000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000697000 seconds]
+    [Time delta from previous displayed frame: 0.000697000 seconds]
+    [Time since reference or first frame: 0.000709000 seconds]
+    Frame Number: 3
+    Frame Length: 66 bytes (528 bits)
+    Capture Length: 66 bytes (528 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp]
+Ethernet II, Src: 02:fc:00:00:00:05 (02:fc:00:00:00:05), Dst: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+    Destination: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        Address: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        Address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.0.2.1, Dst: 192.0.2.2
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 52
+    Identification: 0x8bf3 (35827)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 60
+    Protocol: TCP (6)
+    Header Checksum: 0x2ecd [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.0.2.1
+    Destination Address: 192.0.2.2
+Transmission Control Protocol, Src Port: 60404, Dst Port: 2024, Seq: 1, Ack: 110, Len: 0
+    Source Port: 60404
+    Destination Port: 2024
+    [Stream index: 0]
+    [Conversation completeness: Incomplete (12)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..0. = SYN-ACK: Absent
+        .... ...0 = SYN: Absent
+        [Completeness Flags: ··DA··]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3859495798
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 110    (relative ack number)
+    Acknowledgment number (raw): 3428212795
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 0... = Push: Not set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······A····]
+    Window: 332
+    [Calculated window size: 332]
+    [Window size scaling factor: -1 (unknown)]
+    Checksum: 0x20e3 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3682136458: TSval 3682136458, TSecr 3260284737
+            Timestamp echo reply: 3260284737
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.000709000 seconds]
+        [Time since previous frame in this TCP stream: 0.000697000 seconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 2]
+        [The RTT to ACK the segment was: 0.000697000 seconds]
+
+Frame 4: 70 bytes on wire (560 bits), 70 bytes captured (560 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul  6, 2026 09:22:49.848601000 UTC
+    UTC Arrival Time: Jul  6, 2026 09:22:49.848601000 UTC
+    Epoch Arrival Time: 1783329769.848601000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.042959000 seconds]
+    [Time delta from previous displayed frame: 0.042959000 seconds]
+    [Time since reference or first frame: 0.043668000 seconds]
+    Frame Number: 4
+    Frame Length: 70 bytes (560 bits)
+    Capture Length: 70 bytes (560 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ipv6:icmpv6]
+Ethernet II, Src: 02:fc:00:00:00:05 (02:fc:00:00:00:05), Dst: IPv6mcast_02 (33:33:00:00:00:02)
+    Destination: IPv6mcast_02 (33:33:00:00:00:02)
+        Address: IPv6mcast_02 (33:33:00:00:00:02)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...1 .... .... .... .... = IG bit: Group address (multicast/broadcast)
+    Source: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        Address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv6 (0x86dd)
+Internet Protocol Version 6, Src: fe80::fc:ff:fe00:5, Dst: ff02::2
+    0110 .... = Version: 6
+    .... 0000 0000 .... .... .... .... .... = Traffic Class: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        .... 0000 00.. .... .... .... .... .... = Differentiated Services Codepoint: Default (0)
+        .... .... ..00 .... .... .... .... .... = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    .... 0000 0000 0000 0000 0000 = Flow Label: 0x00000
+    Payload Length: 16
+    Next Header: ICMPv6 (58)
+    Hop Limit: 255
+    Source Address: fe80::fc:ff:fe00:5
+    Destination Address: ff02::2
+Internet Control Message Protocol v6
+    Type: Router Solicitation (133)
+    Code: 0
+    Checksum: 0x792c [correct]
+    [Checksum Status: Good]
+    Reserved: 00000000
+    ICMPv6 Option (Source link-layer address : 02:fc:00:00:00:05)
+        Type: Source link-layer address (1)
+        Length: 1 (8 bytes)
+        Link-layer address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+
+Frame 5: 70 bytes on wire (560 bits), 70 bytes captured (560 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Jul  6, 2026 09:22:51.780720000 UTC
+    UTC Arrival Time: Jul  6, 2026 09:22:51.780720000 UTC
+    Epoch Arrival Time: 1783329771.780720000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 1.932119000 seconds]
+    [Time delta from previous displayed frame: 1.932119000 seconds]
+    [Time since reference or first frame: 1.975787000 seconds]
+    Frame Number: 5
+    Frame Length: 70 bytes (560 bits)
+    Capture Length: 70 bytes (560 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+Ethernet II, Src: 02:fc:00:00:00:01 (02:fc:00:00:00:01), Dst: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+    Destination: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        Address: 02:fc:00:00:00:05 (02:fc:00:00:00:05)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        Address: 02:fc:00:00:00:01 (02:fc:00:00:00:01)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.0.2.2, Dst: 8.8.8.8
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 56
+    Identification: 0xb905 (47365)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xaf9d [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.0.2.2
+    Destination Address: 8.8.8.8
+User Datagram Protocol, Src Port: 40254, Dst Port: 53
+    Source Port: 40254
+    Destination Port: 53
+    Length: 36
+    Checksum: 0xd247 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 0]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (28 bytes)
+Domain Name System (query)
+    Transaction ID: 0x75ec
+    Flags: 0x0100 Standard query
+        0... .... .... .... = Response: Message is a query
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+    Questions: 1
+    Answer RRs: 0
+    Authority RRs: 0
+    Additional RRs: 0
+    Queries
+        github.com: type AAAA, class IN
+            Name: github.com
+            [Name Length: 10]
+            [Label Count: 2]
+            Type: AAAA (28) (IP6 Address)
+            Class: IN (0x0001)
+
